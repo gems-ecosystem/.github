@@ -45,6 +45,14 @@ Contributions of all kinds are welcome: models, documentation, issues and review
 
 The governance, the code of conduct and the security policy of the project are being set up in the [GEMS repository](https://github.com/gems-ecosystem/GEMS/issues/1). They will apply to every repository of this organisation.
 
+## 🏛️ Supporting Institutions
+
+| RTE International | Scalian |
+|---|---|
+| <img src="../images/rtei-logo.png" alt="RTE International logo" height="100px"/> | <img src="../images/scalian-logo.svg#gh-light-mode-only" alt="Scalian logo" width="220px"/> <img src="../images/scalian-logo-on-white.svg#gh-dark-mode-only" alt="Scalian logo" width="250px"/> |
+
+The logos are trademarks of their respective owners.
+
 ## ⚖️ License
 
 The GEMS repositories are published under the [Mozilla Public License 2.0](https://www.mozilla.org/en-US/MPL/2.0/).
