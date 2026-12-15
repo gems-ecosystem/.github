@@ -48,7 +48,7 @@ The governance, the code of conduct and the security policy of the project are b
 ## 🏛️ Supporting Institutions
 
 | RTE | RTE International | Scalian |
-|---|---|---|
+|:---:|:---:|:---:|
 | <img src="../images/rte_white.png#gh-dark-mode-only" alt="RTE logo" height="100px"/> <img src="../images/rte_black.png#gh-light-mode-only" alt="RTE logo" height="100px"/> | <img src="../images/rtei-logo-white.png#gh-dark-mode-only" alt="RTE International logo" height="100px"/> <img src="../images/rtei-logo.png#gh-light-mode-only" alt="RTE International logo" height="100px"/> | <img src="../images/scalian-logo-white.svg#gh-dark-mode-only" alt="Scalian logo" width="220px"/> <img src="../images/scalian-logo.svg#gh-light-mode-only" alt="Scalian logo" width="220px"/> |
 
 The logos are trademarks of their respective owners.
