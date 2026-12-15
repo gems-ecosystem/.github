@@ -1,6 +1,5 @@
 <p align="center">
-  <img src="../images/gems-logo.svg#gh-light-mode-only" alt="GEMS logo" width="600"/>
-  <img src="../images/gems-logo-white.svg#gh-dark-mode-only" alt="GEMS logo" width="600"/>
+  <img src="../images/gems-logo.svg" alt="GEMS logo" width="600"/>
 </p>
 
 ## 🙋‍♀️ A short introduction
